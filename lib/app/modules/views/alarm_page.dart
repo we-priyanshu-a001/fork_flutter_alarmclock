@@ -100,7 +100,7 @@ class _AlarmPageState extends State<AlarmPage> {
                                 Switch(
                                   onChanged: (bool value) {},
                                   value: true,
-                                  activeColor: Colors.white,
+                                  activeThumbColor: Colors.white,
                                 ),
                               ],
                             ),
